@@ -1,22 +1,133 @@
-# 💫 About Me:
-I’m a Full Stack Developer passionate about building scalable web and mobile apps. I enjoy solving real-world problems, debugging tough issues, and constantly learning new technologies.
+<!--
+  Somanath Reddy | GitHub Profile
+  Repository: https://github.com/somanath-10/somanath-10
+  Tip: Keep the assets/ folder alongside this README.
+-->
 
+<div align="center">
+  <img src="./assets/hero.gif" width="100%" alt="Animated banner: Somanath Reddy — Full Stack Developer, web, mobile, backend and cloud" />
+</div>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/somanathreddys) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:somanathr1006@gmail.com) 
+<p align="center">
+  <a href="https://github.com/somanath-10"><img src="https://komarev.com/ghpvc/?username=somanath-10&amp;label=PROFILE%20VIEWS&amp;color=6366f1&amp;style=flat-square" alt="Profile views" /></a>
+  <img src="https://img.shields.io/badge/BUILDING-WITH%20PURPOSE-06B6D4?style=flat-square&amp;labelColor=101828" alt="Building with purpose" />
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=somanath-10&theme=dark&hide_border=false)<br/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=21&amp;duration=3000&amp;pause=1000&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=860&amp;height=52&amp;lines=Creating+scalable+web+experiences;Building+mobile+apps+that+feel+great;Turning+complex+problems+into+simple+products;Always+learning.+Always+shipping." />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=21&amp;duration=3000&amp;pause=1000&amp;color=4338CA&amp;center=true&amp;vCenter=true&amp;width=860&amp;height=52&amp;lines=Creating+scalable+web+experiences;Building+mobile+apps+that+feel+great;Turning+complex+problems+into+simple+products;Always+learning.+Always+shipping." />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=21&amp;duration=3000&amp;pause=1000&amp;color=4338CA&amp;center=true&amp;vCenter=true&amp;width=860&amp;height=52&amp;lines=Creating+scalable+web+experiences;Building+mobile+apps+that+feel+great;Turning+complex+problems+into+simple+products;Always+learning.+Always+shipping." alt="Animated developer introduction" />
+  </picture>
+</p>
 
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=somanath-10&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=somanath-10&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://www.linkedin.com/in/somanathreddys/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:somanathr1006@gmail.com"><img src="https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/somanath-10?tab=repositories"><img src="https://img.shields.io/badge/GitHub-My%20Work-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repositories" /></a>
+  <a href="https://leetcode.com/u/somanathreddy/"><img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode" /></a>
+</p>
 
 ---
-![](https://komarev.com/ghpvc/?username=somanath-10&color=green)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+### <img src="https://img.shields.io/badge/01-ABOUT-7C3AED?style=flat-square" alt="01 About" /> &nbsp; A little about me
+
+I'm a **Full Stack Developer** who enjoys building scalable **web and mobile applications**. I care about clean interfaces, dependable APIs, performance, and solving real problems through code.
+
+- **I build:** responsive products, intuitive mobile experiences, and reliable backend systems.
+- **I enjoy:** debugging difficult issues, refining user experiences, and understanding how systems work.
+- **My approach:** keep learning, build thoughtfully, and ship things that work.
+
+### <img src="https://img.shields.io/badge/02-TOOLBOX-06B6D4?style=flat-square" alt="02 Toolbox" /> &nbsp; Technologies I use
+
+<table>
+  <tr>
+    <td width="155"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=cpp,java,js,ts&amp;theme=dark" alt="C++, Java, JavaScript, TypeScript" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,redux,tailwind&amp;theme=dark" alt="React, Redux, Tailwind CSS" /></td>
+  </tr>
+  <tr>
+    <td><b>Backend &amp; cloud</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,prisma,aws&amp;theme=dark" alt="Node.js, Express, Prisma, AWS" /></td>
+  </tr>
+  <tr>
+    <td><b>Data &amp; caching</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis&amp;theme=dark" alt="MongoDB, PostgreSQL, MySQL, Redis" /></td>
+  </tr>
+</table>
+
+**Also in my toolkit:** `React Native` · `React Router` · `Socket.IO` · `JWT` · `Nodemon`
+
+### <img src="https://img.shields.io/badge/03-FEATURED%20WORK-7C3AED?style=flat-square" alt="03 Featured work" /> &nbsp; Things I've built
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ CodeQuest</h3>
+      <p>A React project with a live web demo.</p>
+      <a href="https://github.com/somanath-10/codequest"><b>View code ↗</b></a> &nbsp;·&nbsp; <a href="https://codequest-iota.vercel.app/"><b>Live demo ↗</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 StudyNotion</h3>
+      <p>A web application with frontend and server components.</p>
+      <a href="https://github.com/somanath-10/studynotion"><b>View code ↗</b></a> &nbsp;·&nbsp; <a href="https://studynotion-seven-lac.vercel.app/"><b>Live demo ↗</b></a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/somanath-10?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20all%20repositories-101828?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore all repositories" />
+  </a>
+</p>
+
+### <img src="https://img.shields.io/badge/04-GITHUB%20PULSE-06B6D4?style=flat-square" alt="04 GitHub pulse" /> &nbsp; Activity & insights
+
+<p align="center">
+  <img height="183" src="https://github-stats-extended.vercel.app/api?username=somanath-10&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1528&amp;title_color=67E8F9&amp;text_color=CBD5E1&amp;icon_color=A78BFA&amp;ring_color=67E8F9&amp;cache_seconds=86400" alt="Somanath's GitHub statistics" />
+  <img height="183" src="https://github-stats-extended.vercel.app/api/top-langs/?username=somanath-10&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0D1528&amp;title_color=67E8F9&amp;text_color=CBD5E1&amp;cache_seconds=86400" alt="Most used languages in public repositories" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=somanath-10&amp;hide_border=true&amp;background=0D1528&amp;stroke=334155&amp;ring=67E8F9&amp;fire=A78BFA&amp;currStreakLabel=67E8F9&amp;sideLabels=CBD5E1&amp;dates=94A3B8" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=somanath-10&amp;bg_color=0D1528&amp;color=CBD5E1&amp;title_color=67E8F9&amp;line=8B5CF6&amp;point=22D3EE&amp;area_color=7C3AED&amp;area=true&amp;hide_border=true&amp;radius=12&amp;custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
+</p>
+
+### <img src="https://img.shields.io/badge/05-CONTRIBUTIONS-7C3AED?style=flat-square" alt="05 Contributions" /> &nbsp; The contribution trail
+
+<p align="center"><sub>A little animation powered by my GitHub contribution history.</sub></p>
+
+<!-- The snake images appear after .github/workflows/snake.yml has run successfully at least once. -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/somanath-10/somanath-10/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/somanath-10/somanath-10/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/somanath-10/somanath-10/output/github-snake.svg" alt="Animated contribution snake, generated daily by GitHub Actions" width="100%" />
+  </picture>
+</p>
+
+<details>
+  <summary><b>🏆 See GitHub trophies</b></summary>
+  <br />
+  <p align="center">
+    <img src="https://github-profile-trophy.vercel.app/?username=somanath-10&amp;theme=algolia&amp;no-frame=true&amp;no-bg=true&amp;row=1&amp;column=6&amp;margin-w=8" alt="GitHub trophies" width="98%" />
+  </p>
+</details>
+
+---
+
+<div align="center">
+  <h3>Let's build something worth using.</h3>
+  <p>Have an idea, a challenging bug, or an interesting collaboration?</p>
+  <a href="mailto:somanathr1006@gmail.com"><img src="https://img.shields.io/badge/LET'S%20TALK-Email%20me-7C3AED?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Contact me by email" /></a>
+  <br />
+  <sub>Made with curiosity, code, and a little motion.</sub>
+  <br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101B33,50:4F46E5,100:06B6D4&amp;height=105&amp;section=footer" width="100%" alt="Gradient wave footer" />
+</div>
