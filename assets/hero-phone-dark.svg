@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 330" width="320" height="330" role="img" aria-label="Somanath Reddy, Full Stack Developer. A metro map with lines running to Web, Mobile, Backend, Cloud and Data.">
+<title>Somanath Reddy, Full Stack Developer. A metro map with lines running to Web, Mobile, Backend, Cloud and Data.</title>
+<style>
+text{font-family:'Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif;font-size:15px;font-weight:500;fill:#EEF2FF}
+.train{stroke:#0D1528;stroke-width:4;stroke-dasharray:3 197;stroke-dashoffset:3;animation:run linear infinite}
+@keyframes run{to{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion:reduce){.train{display:none}}
+</style>
+<clipPath id="p"><rect width="320" height="330" rx="14"/></clipPath>
+<g clip-path="url(#p)">
+<rect width="320" height="330" fill="#0D1528"/>
+<g fill="none" stroke-width="10" stroke-linecap="round"><path d="M-10,212 L88 212 Q104 212 115.3 200.7 L136.7 179.3 Q148 168 164 168 L236,168" stroke="#A78BFA"/><path d="M-10,212 L236,212" stroke="#A78BFA"/><path d="M-10,226 L24 226 Q40 226 51.3 237.3 L54.7 240.7 Q66 252 82 252 L236,252" stroke="#22D3EE"/><path d="M-10,240 L10 240 Q26 240 37.3 251.3 L72.7 286.7 Q84 298 100 298 L236,298" stroke="#FBBF24"/><path class="train" pathLength="100" d="M-10,212 L88 212 Q104 212 115.3 200.7 L136.7 179.3 Q148 168 164 168 L236,168" style="animation-duration:8s;animation-delay:0s"/><path class="train" pathLength="100" d="M-10,226 L24 226 Q40 226 51.3 237.3 L54.7 240.7 Q66 252 82 252 L236,252" style="animation-duration:9s;animation-delay:-2.3s"/><path class="train" pathLength="100" d="M-10,240 L10 240 Q26 240 37.3 251.3 L72.7 286.7 Q84 298 100 298 L236,298" style="animation-duration:10s;animation-delay:-4.6s"/></g>
+<g stroke-linecap="round"><g><circle cx="236" cy="168" r="7.5" fill="#0D1528" stroke="#EEF2FF" stroke-width="3.5"/><text x="254" y="173.4" text-anchor="start">Web</text></g>
+<g><circle cx="236" cy="212" r="7.5" fill="#0D1528" stroke="#EEF2FF" stroke-width="3.5"/><text x="254" y="217.4" text-anchor="start">Mobile</text></g>
+<g><circle cx="146" cy="252" r="7.5" fill="#0D1528" stroke="#EEF2FF" stroke-width="3.5"/><text x="146" y="279.8" text-anchor="middle">Backend</text></g>
+<g><circle cx="236" cy="252" r="7.5" fill="#0D1528" stroke="#EEF2FF" stroke-width="3.5"/><text x="254" y="257.4" text-anchor="start">Cloud</text></g>
+<g><circle cx="236" cy="298" r="7.5" fill="#0D1528" stroke="#EEF2FF" stroke-width="3.5"/><text x="254" y="303.4" text-anchor="start">Data</text></g></g>
+<text x="20" y="62" style="font-size:50px;font-weight:700;letter-spacing:-1.8px">Somanath</text><text x="20" y="108" style="font-size:50px;font-weight:700;letter-spacing:-1.8px">Reddy</text><text x="22" y="138" style="font-size:19px;fill:#A3B0CC">Full Stack Developer</text>
+</g>
+<rect x=".5" y=".5" width="319" height="329" rx="13.5" fill="none" stroke="#24304D"/>
+</svg>
