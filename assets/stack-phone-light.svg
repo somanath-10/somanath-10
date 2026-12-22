@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 624" width="320" height="624" role="img" aria-label="My stack as a metro map. Languages: C++, Java, JavaScript, TypeScript. Frontend: React, React Router, Redux, Tailwind CSS, React Native. Backend: Node.js, Express, Socket.IO, JWT, Nodemon, Prisma, AWS. Data, reached through Prisma: PostgreSQL, MySQL, MongoDB, Redis.">
+<title>My stack as a metro map. Languages: C++, Java, JavaScript, TypeScript. Frontend: React, React Router, Redux, Tailwind CSS, React Native. Backend: Node.js, Express, Socket.IO, JWT, Nodemon, Prisma, AWS. Data, reached through Prisma: PostgreSQL, MySQL, MongoDB, Redis.</title>
+<style>
+text{font-family:'Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif;font-size:14px;font-weight:500;fill:#101B33}
+.train{stroke:#FFFFFF;stroke-width:4;stroke-dasharray:3 197;stroke-dashoffset:3;animation:run linear infinite}
+@keyframes run{to{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion:reduce){.train{display:none}}
+</style>
+<clipPath id="p"><rect width="320" height="624" rx="14"/></clipPath>
+<g clip-path="url(#p)">
+<rect width="320" height="624" fill="#F3F5FB"/>
+<g fill="none" stroke-width="10" stroke-linecap="round"><path d="M36,78 L270,78" stroke="#101B33"/><path d="M190,78 L190 91 Q190 104 180.8 113.2 L161.3 132.7 Q150 144 134 144 L82 144 Q66 144 54.7 155.3 L47.3 162.7 Q36 174 36 190 L36,376" stroke="#7C3AED"/><path d="M190,78 L190,454" stroke="#06B6D4"/><path d="M190,414 L166 414 Q150 414 134 414 L52 414 Q36 414 36 430 L36,590" stroke="#F59E0B"/><path class="train" pathLength="100" d="M190,78 L190 91 Q190 104 180.8 113.2 L161.3 132.7 Q150 144 134 144 L82 144 Q66 144 54.7 155.3 L47.3 162.7 Q36 174 36 190 L36,376" style="animation-duration:9s;animation-delay:0s"/><path class="train" pathLength="100" d="M190,78 L190,454" style="animation-duration:10s;animation-delay:-2.3s"/><path class="train" pathLength="100" d="M190,414 L166 414 Q150 414 134 414 L52 414 Q36 414 36 430 L36,590" style="animation-duration:8s;animation-delay:-4.6s"/></g>
+<g stroke-linecap="round"><g><circle cx="36" cy="78" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="36" y="108.1" text-anchor="middle">C++</text></g>
+<g><circle cx="104" cy="78" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="104" y="108.1" text-anchor="middle">Java</text></g>
+<g><path d="M190 78 L270,78" stroke="#101B33" stroke-width="20"/><path d="M190 78 L270,78" stroke="#F3F5FB" stroke-width="12"/><text x="228" y="58" text-anchor="middle">JavaScript, TypeScript</text></g>
+<g><circle cx="36" cy="216" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="54" y="221" text-anchor="start">React</text></g>
+<g><circle cx="36" cy="256" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="54" y="261" text-anchor="start">React Router</text></g>
+<g><circle cx="36" cy="296" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="54" y="301" text-anchor="start">Redux</text></g>
+<g><circle cx="36" cy="336" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="54" y="341" text-anchor="start">Tailwind CSS</text></g>
+<g><circle cx="36" cy="376" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="54" y="381" text-anchor="start">React Native</text></g>
+<g><circle cx="190" cy="214" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="208" y="219" text-anchor="start">Node.js</text></g>
+<g><circle cx="190" cy="254" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="208" y="259" text-anchor="start">Express</text></g>
+<g><circle cx="190" cy="294" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="208" y="299" text-anchor="start">Socket.IO</text></g>
+<g><circle cx="190" cy="334" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="208" y="339" text-anchor="start">JWT</text></g>
+<g><circle cx="190" cy="374" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="208" y="379" text-anchor="start">Nodemon</text></g>
+<g><circle cx="190" cy="414" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="208" y="419" text-anchor="start">Prisma</text></g>
+<g><circle cx="190" cy="454" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="208" y="459" text-anchor="start">AWS</text></g>
+<g><circle cx="36" cy="470" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="54" y="475" text-anchor="start">PostgreSQL</text></g>
+<g><circle cx="36" cy="510" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="54" y="515" text-anchor="start">MySQL</text></g>
+<g><circle cx="36" cy="550" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="54" y="555" text-anchor="start">MongoDB</text></g>
+<g><circle cx="36" cy="590" r="7.5" fill="#F3F5FB" stroke="#101B33" stroke-width="3.5"/><text x="54" y="595" text-anchor="start">Redis</text></g></g>
+<rect x="20" y="22" width="84" height="22" rx="4" fill="#101B33"/><text x="62" y="37.5" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:#FFFFFF">Languages</text><rect x="58" y="172" width="76" height="22" rx="4" fill="#7C3AED"/><text x="96" y="187.5" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:#FFFFFF">Frontend</text><rect x="212" y="172" width="74" height="22" rx="4" fill="#06B6D4"/><text x="249" y="187.5" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:#062A33">Backend</text><rect x="58" y="428" width="50" height="22" rx="4" fill="#F59E0B"/><text x="83" y="443.5" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:#3A2400">Data</text>
+</g>
+<rect x=".5" y=".5" width="319" height="623" rx="13.5" fill="none" stroke="#D9DFEC"/>
+</svg>
